@@ -1,7 +1,7 @@
-**About the library**
+# **About the library**
 Tags layout is an Android library help you to create dynamic tags layout with your colors for tag's text and background
 
-**How to use**:
+# **How to use**:
 Simply add 
 implementation 'com.okqapps.tagslayout:tags-layout:1.0.0'
 to your project dependencies 
