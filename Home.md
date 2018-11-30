@@ -3,10 +3,13 @@ Tags layout is an Android library help you to create dynamic tags layout with yo
 
 # **How to use**:
 Simply add 
-implementation 'com.okqapps.tagslayout:tags-layout:1.0.0'
+
+**implementation 'com.okqapps.tagslayout:tags-layout:1.0.0'**
+
 to your project dependencies 
 
 and then add to your activity or fragment xml
+
     <okqapps.com.tagslayout.TagsLayout
         android:id="@+id/tagsLayout"
         android:layout_width="match_parent"
